@@ -1,0 +1,52 @@
+== Initialization ==
+
+<pre>
+var wc = require("wcjs-gs");
+var player = wc.createPlayer();
+</pre>
+or
+<pre>
+var wc = require("wcjs-gs");
+var player = new wc.Player();
+</pre>
+
+== Player ==
+
+''States:''
+
+* <code>GST_STATE_VOID_PENDING</code>
+* <code>GST_STATE_NULL</code>
+* <code>GST_STATE_READY</code>
+* <code>GST_STATE_PAUSED</code>
+* <code>GST_STATE_PLAYING</code>
+
+''AppSink event types:''
+
+* <code>AppSinkSetup</code>
+* <code>AppSinkNewPreroll</code>
+* <code>AppSinkNewSample</code>
+* <code>AppSinkEos</code>
+
+
+''AppSinkCallbacks:''
+
+* for <code>AppSinkSetup</code> = <code>function( AppSinkSetup, pixelFormatName, width, height, pixelFormat )</code>
+* for <code>AppSinkNewPreroll</code>, <code>AppSinkNewSample</code>, <code>AppSinkEos</code> = <code>function( eventType, frame )</code>
+
+
+''Methods:''
+
+* <code>parseLaunch( pipelineDescription )</code>
+* <code>addAppSinkCallback( appSinkName, appSinkCallback )</code>
+* <code>setState( state )</code>
+
+== VideoFrame ==
+
+''Read only properties:''
+
+* <code>pixelFormatName</code>
+* <code>pixelFormat</code>
+* <code>width</code>
+* <code>height</code>
+* <code>planes</code>: returns <code>Array</code> of planes offsets.
+
