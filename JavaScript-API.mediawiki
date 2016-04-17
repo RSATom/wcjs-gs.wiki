@@ -31,7 +31,8 @@ var player = new wc.Player();
 ''AppSinkCallbacks:''
 
 * for <code>AppSinkSetup</code> = <code>function( AppSinkSetup, pixelFormatName, width, height, pixelFormat )</code>
-* for <code>AppSinkNewPreroll</code>, <code>AppSinkNewSample</code>, <code>AppSinkEos</code> = <code>function( eventType, frame )</code>
+* for <code>AppSinkNewPreroll</code>, <code>AppSinkNewSample</code> = <code>function( eventType, frame )</code>
+* for <code>AppSinkEos</code> = <code>function( AppSinkEos )</code>
 
 
 ''Methods:''
