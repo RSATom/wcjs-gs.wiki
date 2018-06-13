@@ -2,12 +2,7 @@
 
 <pre>
 var wc = require("wcjs-gs");
-var player = wc.createPlayer();
-</pre>
-or
-<pre>
-var wc = require("wcjs-gs");
-var player = new wc.Player();
+var player = new wc.JsPlayer();
 </pre>
 
 == Player ==
