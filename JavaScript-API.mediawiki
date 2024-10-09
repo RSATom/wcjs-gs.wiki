@@ -23,6 +23,7 @@ player.addAppSinkCallback("sink",
         break;
     }
   });
+player.setState(player.GST_STATE_PLAYING);
 </pre>
 
 == Player ==
