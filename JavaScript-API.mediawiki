@@ -2,7 +2,27 @@
 
 <pre>
 var wc = require("wcjs-gs");
-var player = new wc.JsPlayer();
+var player = new wc.JsPlayer(eosCallback);
+player.parseLaunch("videotestsrc ! appsink name=sink");
+player.addAppSinkCallback("sink",
+  function(type, ...args) {
+    switch(type) {
+      case player.AppSinkSetup: {
+        const [mediaType, properties] = args;
+        break;
+      }
+      case player.AppSinkNewPreroll: {
+        const [sample] = args;
+        break;
+      }
+      case player.AppSinkNewSample: {
+        const [sample] = args;
+        break;
+      }
+      case player.AppSinkEos:
+        break;
+    }
+  });
 </pre>
 
 == Player ==
@@ -26,7 +46,7 @@ var player = new wc.JsPlayer();
 ''AppSinkCallbacks:''
 
 * for <code>AppSinkSetup</code> = <code>function(AppSinkSetup, mediaType, properties)</code>
-* for <code>AppSinkNewPreroll</code>, <code>AppSinkNewSample</code> = <code>function(eventType, frame)</code>
+* for <code>AppSinkNewPreroll</code>, <code>AppSinkNewSample</code> = <code>function(eventType, sample)</code>
 * for <code>AppSinkEos</code> = <code>function(AppSinkEos)</code>
 
 
