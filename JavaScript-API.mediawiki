@@ -41,7 +41,6 @@ var player = new wc.JsPlayer();
 
 ''Read only properties:''
 
-* <code>pixelFormatName</code>
 * <code>pixelFormat</code>
 * <code>width</code>
 * <code>height</code>
