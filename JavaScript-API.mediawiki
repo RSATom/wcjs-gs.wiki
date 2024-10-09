@@ -1,8 +1,8 @@
 == Initialization ==
 
 <pre>
-var wc = require("wcjs-gs");
-var player = new wc.JsPlayer(eosCallback);
+var wcjs = require("wcjs-gs");
+var player = new wcjs.JsPlayer(eosCallback);
 player.parseLaunch("videotestsrc ! appsink name=sink");
 player.addAppSinkCallback("sink",
   function(type, ...args) {
