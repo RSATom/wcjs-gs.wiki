@@ -33,6 +33,7 @@ var player = new wc.JsPlayer();
 ''Methods:''
 
 * <code>parseLaunch(pipelineDescription)</code>
+* <code>addCapsProbe(elementName, padName, function(mediaType, properties))</code>
 * <code>addAppSinkCallback(appSinkName, appSinkCallback)</code>
 * <code>setState(state)</code>
 
